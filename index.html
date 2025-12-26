@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio / Développeur web</title>
+    <style>
+    body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; scroll-behavior: smooth;}
+    header { background: #56aeb9;color: #fff; padding: lrem; position: fixed; width: 100%; top: 0;}
+    nav ul { list-style: none; display: flex; justify-content: center; gap: 20px;}
+    nav a { color: white; text-decoration: none; font-weight: bold;}
+    section { padding: 80px 20px; max-width: 800px; margin: auto; border-bottom: 1px solid #ccc;}
+    video { width: 100%; max-width: 600px; height: auto; border-radius: 8px;}
+    form div { margin-bottom: 10px;}
+    input,textarea{ width: 100%; padding: 8px; margin-top: 5px;}
+    button { background: #007BFF; color: white; border: none; padding: 10px 20px ; cursor: pointer;}
+    </style>
+</head>
+
+<body>
+    <!--barre de navigation-->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="accueil">Accueil</a></li>
+                <li><a href="à propos">A propos</a></li>
+                <li><a href="Mes compétences"> Mes Compétences</a></li>
+                <li><a href="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!--section accueil-->
+        <section id="accueil">
+            <h1>Bienvenue sur mon portfolio</h1>
+            <p>Découvrez mon univers et mes réalisations en vidéo</p>
+            <body>
+                <video controls width="400" height="200" autoplay loop>
+                <source src="video.mp4" type="video/mp4"  />
+            </video>
+            </body>
+        </section>
+        <div>
+        <!--section à props-->
+        <section>
+            <h2>A prpos de moi</h2>
+            <p>Bonjour !je suis passionné par l'informatique et j'apprends actuellement a creer des sites web avec html</p>
+            <p>j'aime apprendre de nouvelles choses et partager mes connaissances avec les autres</p>
+        </section>
+
+        <!--section projets-->
+        <section>
+            <section id="projets">
+            <h2>Mes projets</h2>
+            <ul>
+                <li><strong>Application E-commerce :</strong> Création d'une boutique en ligne complète.</li>
+                <li><strong>Blog personnel :</strong> Site optmisé pour le SEO avec CMS.</li>
+            </ul>
+        </section>
+        
+        <!--section compétences-->
+        <section id="compétences">
+            <h2>Mes Compétences</h2>
+            <ul>
+                <li>Creer la structure d'une page avec HTML</li>
+                <li>Mettre en forme avec CSS (Sémantiques et Flexbox)</li>
+                <li>Organiser le contenu avec des divs et sedtions</li>
+                <li>Rendre une page responsive </li>
+            </ul>
+        </section>
+
+        <!--section contact-->
+        <section id="contact">
+            <h2>Me Contacter</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="nom">Nom:</label><input type="text" id="nom" name="user_name" required>
+                </div>
+                <div>
+                    <label for="email">Email :</label><input type="email" id="email" name="user_email" required>
+                </div>
+                <div>
+                    <label for="message">Message :</label><textarea name="user_message" id="message" rows="5"></textarea>
+                </div>
+                <button type="submit">Envoyer mon message</button>
+            <p>Vous pouver me contacter par mail :</p>
+            <p>snoweagen@gmail.com</p>
+             <a href="mailto:snoweagen@gmail.com"></a>
+        </section>
+    </div>
+    </main>
+    
+    <footer>
+        <p style="text-align: center;">&copy;2025 - Mon portfolio - ceer avec HTML et CSS</p>
+    </footer>
+</body>
+</html>
